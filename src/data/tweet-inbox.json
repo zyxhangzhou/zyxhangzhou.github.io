@@ -1,6 +1,6 @@
 {
   "ownerUserId": 5111371868,
-  "lastUpdateId": 347660390,
+  "lastUpdateId": 347660391,
   "items": [
     {
       "id": "2088927757128642783",
@@ -1521,6 +1521,14 @@
       "telegramChatId": 5111371868,
       "receivedAt": "2026-12-07T06:58:39.000Z",
       "telegramText": "https://x.com/xulijian1994/status/2129744718510924188?a=HTTNm_vPm5NLrrb0WCc&s=52"
+    },
+    {
+      "id": "2132075700492398850",
+      "url": "https://x.com/i/status/2132075700492398850",
+      "telegramMessageId": 409,
+      "telegramChatId": 5111371868,
+      "receivedAt": "2026-12-14T16:03:14.000Z",
+      "telegramText": "https://x.com/antiaivo/status/2132075700492398850?a=5tk-4iqSriinI8gnTDs&s=52"
     }
   ]
 }
